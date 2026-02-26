@@ -1,0 +1,8 @@
+# requirements.txt
+fastapi
+uvicorn
+python-dotenv
+yfinance
+groq
+ddgs
+pydantic
